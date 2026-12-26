@@ -903,8 +903,7 @@
                                 fresh random salt and IV for every backup and a key stretched with PBKDF2).</li>
                             <li><strong>The file goes straight from your phone to your Drive.</strong> We do not run a
                                 server that stores your ledger, and we cannot open your Drive.</li>
-                            <li><strong>Restoring merges, record by record</strong>, and shows you the books where two
-                                devices disagree instead of overwriting one of them.</li>
+                            <li><strong>Restoring merges, record by record</strong>, keeping the latest edit of each record instead of overwriting one phone with another.</li>
                             <li><strong>You can delete it yourself</strong> — remove the files from your Drive, or
                                 disconnect the app in your Google or Huawei account settings.</li>
                         </ul>
@@ -1002,8 +1001,7 @@
 
                 <h3>Can I sync MRE CashBook between two devices?</h3>
                 <p>Yes, through backup and restore. The first device uploads an encrypted backup to your Drive, the
-                    second one downloads it, and the two databases are merged record by record — with a list of the
-                    books where they disagree. It is not live, continuous editing on two phones at once.</p>
+                    second one downloads it, and the two databases are merged record by record, keeping the latest edit of each. It is not live, continuous editing on two phones at once.</p>
 
                 <h3>Can I export my cashbook to PDF?</h3>
                 <p>Yes. Reports and receipts export as PDF with the columns you choose, and the entry count is shown
@@ -1201,7 +1199,7 @@
               "name": "Can I sync MRE CashBook between two devices?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, through backup and restore. The first device uploads an encrypted backup to your Drive, the second one downloads it, and the two databases are merged record by record, with a list of the books where they disagree. It is not live, continuous editing on two phones at once."
+                "text": "Yes, through backup and restore. The first device uploads an encrypted backup to your Drive, the second one downloads it, and the two databases are merged record by record, keeping the latest edit of each. It is not live, continuous editing on two phones at once."
               }
             },
             {
